@@ -1,0 +1,67 @@
+{
+  "project_info": {
+    "project_number": "421291105195",
+    "project_id": "engineer-a1fff",
+    "storage_bucket": "engineer-a1fff.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:421291105195:android:b6c4a69821a2c0091ed0ee",
+        "android_client_info": {
+          "package_name": "com.codify.engineer"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyCQZqx7Wy0dBntN2wh_GshViNw_7sWX0l4"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    },
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:421291105195:android:9079b8a065ee60ee1ed0ee",
+        "android_client_info": {
+          "package_name": "com.codify.enginer_super_admin"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyCQZqx7Wy0dBntN2wh_GshViNw_7sWX0l4"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    },
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:421291105195:android:8f56f626292b20c61ed0ee",
+        "android_client_info": {
+          "package_name": "com.example.location_feature"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyCQZqx7Wy0dBntN2wh_GshViNw_7sWX0l4"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
